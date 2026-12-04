@@ -1,0 +1,20 @@
+{
+  "name": "textual_image",
+  "package": "textual-image",
+  "version": "1.0.0",
+  "title": "مكتبة textual_image — مكتبة textual_image للغة APL للغة APL",
+  "description": "مكتبة textual_image للغة APL. كلمات عربية للغة APL تلف حزمة textual_image.",
+  "entry": "textual_image_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textual-image"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textual_image"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textual_image"
+}
